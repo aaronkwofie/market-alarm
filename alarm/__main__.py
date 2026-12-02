@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import notify, report, scoring, sources
+from . import notify, report, scoring, signals, sources
 
 STATE_FILE = Path("data/state.json")
 SITE_DIR = Path("site")
@@ -68,7 +68,7 @@ def run(test_email=False, now=None):
             stream.reconfigure(encoding="utf-8", errors="replace")
         except AttributeError:
             pass
-    now =now or datetime.now(timezone.utc).replace(microsecond=0)
+    now = now or datetime.now(timezone.utc).replace(microsecond=0)
     now_et = now.astimezone(report.ET)
     today_et = now_et.date().isoformat()
 
@@ -168,6 +168,13 @@ def run(test_email=False, now=None):
     for k in [k for k, v in sent.items() if v is None]:
         sent.pop(k)
 
+    # ---- trade signals for the MT5 EA (isolated: a failure here never stops the alarm)
+    try:
+        sig_doc = signals.build(state, now)
+    except Exception as exc:  # noqa: BLE001
+        print(f"[signals failed] {exc}")
+        sig_doc = {"updated": now.isoformat(), "signals": []}
+
     # ---- prune + history (one point per ~hour, or on regime change)
     cutoff = (now - timedelta(days=14)).isoformat()
     state["sent"] = {k: v for k, v in sent.items() if v and v >= cutoff}
@@ -185,6 +192,7 @@ def run(test_email=False, now=None):
     public = {"updated": now.isoformat(), "score": ev["score"], "regime": regime,
               "reliable": ev["reliable"], "components": ev["components"], "errors": data["errors"]}
     (SITE_DIR / "status.json").write_text(json.dumps(public, indent=1), encoding="utf-8")
+    (SITE_DIR / "signals.json").write_text(json.dumps(sig_doc, indent=1), encoding="utf-8")
 
     print(f"[{now:%Y-%m-%d %H:%M} UTC] score={ev['score']} regime={regime} "
           f"coverage={ev['coverage']:.0%} events={[t for _, t, _ in events]}")
