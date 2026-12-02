@@ -6,8 +6,8 @@ Rules (daily candles from Yahoo Finance, the same source the bot already uses):
   Otherwise neutral. If a symbol was BUY/SELL and turns neutral, one CLOSE is sent.
 
 A signal keeps the same id until its direction changes, so the EA opens ONE trade
-per change of direction. Stop loss / take profit are left out on purpose: the EA
-sets them from live ATR.
+per change of direction (it will not re-enter after a stop-out until the trend flips).
+Stop loss / take profit are left out on purpose: the EA sets them from live ATR.
 """
 
 from concurrent.futures import ThreadPoolExecutor
