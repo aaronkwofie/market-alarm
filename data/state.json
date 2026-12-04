@@ -2615,8 +2615,8 @@
  },
  "signals": {
   "USDCAD": {
-   "action": "CLOSE",
-   "id": "USDCAD-CLOSE-202612041330"
+   "action": "BUY",
+   "id": "USDCAD-BUY-202612042200"
   },
   "USDCHF": {
    "action": "BUY",
