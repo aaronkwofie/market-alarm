@@ -2904,6 +2904,10 @@
   "weekly:2026-W49": "2026-12-06T23:00:13+00:00"
  },
  "signals": {
+  "GBPUSD": {
+   "action": "SELL",
+   "id": "GBPUSD-SELL-202612070815"
+  },
   "USDCAD": {
    "action": "CLOSE",
    "id": "USDCAD-CLOSE-202612050015"
