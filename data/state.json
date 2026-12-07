@@ -2948,8 +2948,8 @@
    "id": "EURUSD-SELL-202612071015"
   },
   "GBPUSD": {
-   "action": "CLOSE",
-   "id": "GBPUSD-CLOSE-202612071600"
+   "action": "SELL",
+   "id": "GBPUSD-SELL-202612071615"
   },
   "USDCAD": {
    "action": "CLOSE",
