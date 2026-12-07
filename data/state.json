@@ -2910,8 +2910,8 @@
  },
  "signals": {
   "EURUSD": {
-   "action": "CLOSE",
-   "id": "EURUSD-CLOSE-202612070900"
+   "action": "SELL",
+   "id": "EURUSD-SELL-202612070915"
   },
   "GBPUSD": {
    "action": "SELL",
