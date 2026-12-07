@@ -2940,6 +2940,11 @@
    "r": "RED",
    "s": 35.8,
    "t": "2026-12-07T21:45:12+00:00"
+  },
+  {
+   "r": "RED",
+   "s": 35.8,
+   "t": "2026-12-07T22:45:12+00:00"
   }
  ],
  "regime": "RED",
@@ -2978,8 +2983,8 @@
    "id": "EURUSD-SELL-202612071015"
   },
   "GBPUSD": {
-   "action": "SELL",
-   "id": "GBPUSD-SELL-202612072230"
+   "action": "CLOSE",
+   "id": "GBPUSD-CLOSE-202612072245"
   },
   "USDCAD": {
    "action": "CLOSE",
