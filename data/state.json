@@ -3034,16 +3034,16 @@
  },
  "signals": {
   "EURUSD": {
-   "action": "CLOSE",
-   "id": "EURUSD-CLOSE-202612080945"
+   "action": "SELL",
+   "id": "EURUSD-SELL-202612081015"
   },
   "GBPUSD": {
    "action": "CLOSE",
    "id": "GBPUSD-CLOSE-202612080015"
   },
   "NZDUSD": {
-   "action": "CLOSE",
-   "id": "NZDUSD-CLOSE-202612080915"
+   "action": "SELL",
+   "id": "NZDUSD-SELL-202612081015"
   },
   "USDCAD": {
    "action": "BUY",
