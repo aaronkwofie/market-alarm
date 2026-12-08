@@ -2995,6 +2995,11 @@
    "r": "RED",
    "s": 37.8,
    "t": "2026-12-08T08:45:13+00:00"
+  },
+  {
+   "r": "RED",
+   "s": 37.8,
+   "t": "2026-12-08T09:45:14+00:00"
   }
  ],
  "regime": "RED",
@@ -3029,8 +3034,8 @@
  },
  "signals": {
   "EURUSD": {
-   "action": "SELL",
-   "id": "EURUSD-SELL-202612071015"
+   "action": "CLOSE",
+   "id": "EURUSD-CLOSE-202612080945"
   },
   "GBPUSD": {
    "action": "CLOSE",
