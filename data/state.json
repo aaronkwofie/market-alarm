@@ -3002,8 +3002,8 @@
    "id": "GBPUSD-CLOSE-202612080015"
   },
   "NZDUSD": {
-   "action": "SELL",
-   "id": "NZDUSD-SELL-202612080045"
+   "action": "CLOSE",
+   "id": "NZDUSD-CLOSE-202612080200"
   },
   "USDCAD": {
    "action": "CLOSE",
