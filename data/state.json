@@ -3005,6 +3005,11 @@
    "r": "RED",
    "s": 37.2,
    "t": "2026-12-08T10:45:12+00:00"
+  },
+  {
+   "r": "RED",
+   "s": 37.3,
+   "t": "2026-12-08T11:45:12+00:00"
   }
  ],
  "regime": "RED",
@@ -3039,20 +3044,20 @@
  },
  "signals": {
   "EURUSD": {
-   "action": "SELL",
-   "id": "EURUSD-SELL-202612081015"
+   "action": "CLOSE",
+   "id": "EURUSD-CLOSE-202612081145"
   },
   "GBPUSD": {
    "action": "CLOSE",
    "id": "GBPUSD-CLOSE-202612080015"
   },
   "NZDUSD": {
-   "action": "SELL",
-   "id": "NZDUSD-SELL-202612081015"
+   "action": "CLOSE",
+   "id": "NZDUSD-CLOSE-202612081145"
   },
   "USDCAD": {
-   "action": "CLOSE",
-   "id": "USDCAD-CLOSE-202612081030"
+   "action": "BUY",
+   "id": "USDCAD-BUY-202612081145"
   },
   "USDCHF": {
    "action": "BUY",
