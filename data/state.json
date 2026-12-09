@@ -3199,16 +3199,16 @@
    "id": "AUDUSD-CLOSE-202612091530"
   },
   "BTCUSD": {
-   "action": "SELL",
-   "id": "BTCUSD-SELL-202612091445"
+   "action": "CLOSE",
+   "id": "BTCUSD-CLOSE-202612091915"
   },
   "EURUSD": {
    "action": "SELL",
    "id": "EURUSD-SELL-202612081545"
   },
   "GBPUSD": {
-   "action": "SELL",
-   "id": "GBPUSD-SELL-202612090015"
+   "action": "CLOSE",
+   "id": "GBPUSD-CLOSE-202612091915"
   },
   "NZDUSD": {
    "action": "SELL",
