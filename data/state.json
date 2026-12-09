@@ -3200,8 +3200,8 @@
    "id": "NZDUSD-SELL-202612081530"
   },
   "USDCAD": {
-   "action": "CLOSE",
-   "id": "USDCAD-CLOSE-202612081615"
+   "action": "BUY",
+   "id": "USDCAD-BUY-202612091615"
   },
   "USDCHF": {
    "action": "BUY",
