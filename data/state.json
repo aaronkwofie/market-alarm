@@ -3174,6 +3174,10 @@
   "weekly:2026-W49": "2026-12-06T23:00:13+00:00"
  },
  "signals": {
+  "AUDUSD": {
+   "action": "SELL",
+   "id": "AUDUSD-SELL-202612091515"
+  },
   "BTCUSD": {
    "action": "SELL",
    "id": "BTCUSD-SELL-202612091445"
