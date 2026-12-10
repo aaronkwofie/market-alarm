@@ -3230,8 +3230,8 @@
  },
  "signals": {
   "AUDUSD": {
-   "action": "CLOSE",
-   "id": "AUDUSD-CLOSE-202612100145"
+   "action": "SELL",
+   "id": "AUDUSD-SELL-202612100200"
   },
   "BTCUSD": {
    "action": "CLOSE",
