@@ -3250,6 +3250,11 @@
    "r": "RED",
    "s": 37.8,
    "t": "2026-12-10T11:45:15+00:00"
+  },
+  {
+   "r": "RED",
+   "s": 37.5,
+   "t": "2026-12-10T12:45:11+00:00"
   }
  ],
  "regime": "RED",
@@ -3300,8 +3305,8 @@
    "id": "NZDUSD-SELL-202612081530"
   },
   "USDCAD": {
-   "action": "BUY",
-   "id": "USDCAD-BUY-202612100730"
+   "action": "CLOSE",
+   "id": "USDCAD-CLOSE-202612101245"
   },
   "USDCHF": {
    "action": "BUY",
