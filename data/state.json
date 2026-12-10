@@ -3255,8 +3255,8 @@
  },
  "signals": {
   "AUDUSD": {
-   "action": "SELL",
-   "id": "AUDUSD-SELL-202612100200"
+   "action": "CLOSE",
+   "id": "AUDUSD-CLOSE-202612100730"
   },
   "BTCUSD": {
    "action": "CLOSE",
@@ -3275,8 +3275,8 @@
    "id": "NZDUSD-SELL-202612081530"
   },
   "USDCAD": {
-   "action": "CLOSE",
-   "id": "USDCAD-CLOSE-202612100600"
+   "action": "BUY",
+   "id": "USDCAD-BUY-202612100730"
   },
   "USDCHF": {
    "action": "BUY",
