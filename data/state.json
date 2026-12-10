@@ -3303,8 +3303,8 @@
    "id": "BTCUSD-CLOSE-202612100100"
   },
   "EURUSD": {
-   "action": "SELL",
-   "id": "EURUSD-SELL-202612081545"
+   "action": "CLOSE",
+   "id": "EURUSD-CLOSE-202612101500"
   },
   "GBPUSD": {
    "action": "SELL",
