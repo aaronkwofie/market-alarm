@@ -3502,8 +3502,8 @@
    "id": "AUDUSD-SELL-202612120000"
   },
   "BTCUSD": {
-   "action": "SELL",
-   "id": "BTCUSD-SELL-202612120715"
+   "action": "CLOSE",
+   "id": "BTCUSD-CLOSE-202612120730"
   },
   "EURUSD": {
    "action": "SELL",
