@@ -3705,6 +3705,11 @@
    "r": "RED",
    "s": 32.3,
    "t": "2026-12-14T06:45:23+00:00"
+  },
+  {
+   "r": "RED",
+   "s": 32.3,
+   "t": "2026-12-14T07:45:13+00:00"
   }
  ],
  "regime": "RED",
@@ -3738,8 +3743,8 @@
  },
  "signals": {
   "AUDUSD": {
-   "action": "SELL",
-   "id": "AUDUSD-SELL-202612140345"
+   "action": "CLOSE",
+   "id": "AUDUSD-CLOSE-202612140745"
   },
   "BTCUSD": {
    "action": "CLOSE",
