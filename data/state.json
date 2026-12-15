@@ -3831,12 +3831,12 @@
    "id": "BTCUSD-CLOSE-202612131015"
   },
   "EURUSD": {
-   "action": "SELL",
-   "id": "EURUSD-SELL-202612110500"
+   "action": "CLOSE",
+   "id": "EURUSD-CLOSE-202612150015"
   },
   "GBPUSD": {
-   "action": "SELL",
-   "id": "GBPUSD-SELL-202612091930"
+   "action": "CLOSE",
+   "id": "GBPUSD-CLOSE-202612150015"
   },
   "NZDUSD": {
    "action": "SELL",
