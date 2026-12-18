@@ -4210,6 +4210,11 @@
    "r": "RED",
    "s": 35.0,
    "t": "2026-12-18T11:45:18+00:00"
+  },
+  {
+   "r": "RED",
+   "s": 35.9,
+   "t": "2026-12-18T12:45:10+00:00"
   }
  ],
  "regime": "RED",
@@ -4252,8 +4257,8 @@
    "id": "BTCUSD-SELL-202612170730"
   },
   "EURUSD": {
-   "action": "CLOSE",
-   "id": "EURUSD-CLOSE-202612181230"
+   "action": "SELL",
+   "id": "EURUSD-SELL-202612181245"
   },
   "GBPUSD": {
    "action": "CLOSE",
