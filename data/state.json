@@ -4192,8 +4192,8 @@
    "id": "BTCUSD-SELL-202612170730"
   },
   "EURUSD": {
-   "action": "CLOSE",
-   "id": "EURUSD-CLOSE-202612150015"
+   "action": "SELL",
+   "id": "EURUSD-SELL-202612180015"
   },
   "GBPUSD": {
    "action": "CLOSE",
@@ -4204,8 +4204,8 @@
    "id": "NZDUSD-SELL-202612170015"
   },
   "USDCAD": {
-   "action": "CLOSE",
-   "id": "USDCAD-CLOSE-202612160015"
+   "action": "BUY",
+   "id": "USDCAD-BUY-202612180015"
   },
   "USDCHF": {
    "action": "CLOSE",
