@@ -4655,6 +4655,11 @@
    "r": "YELLOW",
    "s": 47.1,
    "t": "2026-12-22T04:45:17+00:00"
+  },
+  {
+   "r": "YELLOW",
+   "s": 47.1,
+   "t": "2026-12-22T05:45:18+00:00"
   }
  ],
  "regime": "YELLOW",
@@ -4711,8 +4716,8 @@
    "id": "USDCAD-BUY-202612180015"
   },
   "USDCHF": {
-   "action": "CLOSE",
-   "id": "USDCHF-CLOSE-202612220115"
+   "action": "BUY",
+   "id": "USDCHF-BUY-202612220545"
   },
   "USDJPY": {
    "action": "BUY",
