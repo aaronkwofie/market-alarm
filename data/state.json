@@ -4691,8 +4691,8 @@
    "id": "USDCAD-BUY-202612180015"
   },
   "USDCHF": {
-   "action": "CLOSE",
-   "id": "USDCHF-CLOSE-202612140545"
+   "action": "BUY",
+   "id": "USDCHF-BUY-202612220100"
   },
   "USDJPY": {
    "action": "BUY",
