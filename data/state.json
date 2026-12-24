@@ -4924,8 +4924,8 @@
    "id": "EURUSD-SELL-202612190530"
   },
   "GBPUSD": {
-   "action": "CLOSE",
-   "id": "GBPUSD-CLOSE-202612150015"
+   "action": "SELL",
+   "id": "GBPUSD-SELL-202612240200"
   },
   "NZDUSD": {
    "action": "SELL",
