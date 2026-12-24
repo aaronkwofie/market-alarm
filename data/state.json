@@ -4970,6 +4970,11 @@
    "r": "YELLOW",
    "s": 61.2,
    "t": "2026-12-24T19:45:16+00:00"
+  },
+  {
+   "r": "YELLOW",
+   "s": 61.2,
+   "t": "2026-12-24T20:45:16+00:00"
   }
  ],
  "regime": "YELLOW",
@@ -5004,8 +5009,8 @@
    "id": "AUDUSD-SELL-202612180215"
   },
   "BTCUSD": {
-   "action": "SELL",
-   "id": "BTCUSD-SELL-202612241930"
+   "action": "CLOSE",
+   "id": "BTCUSD-CLOSE-202612242045"
   },
   "EURUSD": {
    "action": "SELL",
