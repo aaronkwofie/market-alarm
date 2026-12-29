@@ -5515,6 +5515,11 @@
    "r": "YELLOW",
    "s": 59.0,
    "t": "2026-12-29T09:00:16+00:00"
+  },
+  {
+   "r": "YELLOW",
+   "s": 58.2,
+   "t": "2026-12-29T10:00:15+00:00"
   }
  ],
  "regime": "YELLOW",
@@ -5557,8 +5562,8 @@
    "id": "EURUSD-SELL-202612190530"
   },
   "GBPUSD": {
-   "action": "SELL",
-   "id": "GBPUSD-SELL-202612290900"
+   "action": "CLOSE",
+   "id": "GBPUSD-CLOSE-202612291000"
   },
   "NZDUSD": {
    "action": "SELL",
