@@ -5723,8 +5723,8 @@
    "id": "USDCHF-BUY-202612220830"
   },
   "USDJPY": {
-   "action": "CLOSE",
-   "id": "USDJPY-CLOSE-202612301515"
+   "action": "BUY",
+   "id": "USDJPY-BUY-202612301530"
   }
  }
 }
