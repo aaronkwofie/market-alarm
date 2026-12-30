@@ -5590,6 +5590,11 @@
    "r": "YELLOW",
    "s": 50.5,
    "t": "2026-12-30T00:00:19+00:00"
+  },
+  {
+   "r": "YELLOW",
+   "s": 50.5,
+   "t": "2026-12-30T01:00:18+00:00"
   }
  ],
  "regime": "YELLOW",
@@ -5628,8 +5633,8 @@
    "id": "BTCUSD-CLOSE-202612280715"
   },
   "EURUSD": {
-   "action": "CLOSE",
-   "id": "EURUSD-CLOSE-202612291745"
+   "action": "SELL",
+   "id": "EURUSD-SELL-202612300100"
   },
   "GBPUSD": {
    "action": "CLOSE",
