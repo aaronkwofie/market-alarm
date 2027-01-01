@@ -5945,6 +5945,11 @@
    "r": "RED",
    "s": 39.4,
    "t": "2027-01-01T22:15:10+00:00"
+  },
+  {
+   "r": "RED",
+   "s": 39.4,
+   "t": "2027-01-01T23:15:27+00:00"
   }
  ],
  "regime": "RED",
@@ -5977,8 +5982,8 @@
    "id": "AUDUSD-SELL-202612180215"
   },
   "BTCUSD": {
-   "action": "CLOSE",
-   "id": "BTCUSD-CLOSE-202612280715"
+   "action": "SELL",
+   "id": "BTCUSD-SELL-202701012315"
   },
   "EURUSD": {
    "action": "CLOSE",
