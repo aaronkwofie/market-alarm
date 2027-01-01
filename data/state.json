@@ -5845,6 +5845,11 @@
    "r": "RED",
    "s": 39.4,
    "t": "2027-01-01T02:15:35+00:00"
+  },
+  {
+   "r": "RED",
+   "s": 39.4,
+   "t": "2027-01-01T03:15:12+00:00"
   }
  ],
  "regime": "RED",
@@ -5898,12 +5903,12 @@
    "id": "USDCAD-BUY-202612180015"
   },
   "USDCHF": {
-   "action": "CLOSE",
-   "id": "USDCHF-CLOSE-202612311615"
+   "action": "BUY",
+   "id": "USDCHF-BUY-202701010315"
   },
   "USDJPY": {
-   "action": "CLOSE",
-   "id": "USDJPY-CLOSE-202612311215"
+   "action": "BUY",
+   "id": "USDJPY-BUY-202701010315"
   }
  }
 }
